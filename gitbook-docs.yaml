@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: Specter Docs
+  structure:
+    - type: space
+      key: space-specter-docs
+      title: Specter Docs
+      path: specter-docs
+      default: true
+      content:
+        directory: ./
